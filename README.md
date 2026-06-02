@@ -1,4 +1,4 @@
-# Dhruv
+# Project 1- Student Management System
 Student Management System
 A simple full-stack web application built to manage student information like marks, attendance, and roll numbers. This project helped me understand frontend-backend communication, REST APIs, and CRUD operations using Node.js and Express.js.
 
